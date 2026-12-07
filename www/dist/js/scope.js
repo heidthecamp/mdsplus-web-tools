@@ -141,6 +141,14 @@ export class Scope
                 );
             }
         );
+
+        Utils.bindActions('edit-default-shot', 
+            () => {
+                Scope.edit();
+
+                let input = document.querySelector('#trace-defaults-form-shot_expr');
+                Utils.focusElement(input);
+            });
     
         Utils.bindActions('export', () => Export.exportFile());
     
